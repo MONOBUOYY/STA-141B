@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_adc75d2f2dc9d90ef85b5ba51b02360d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_adc75d2f2dc9d90ef85b5ba51b02360d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_adc75d2f2dc9d90ef85b5ba51b02360d = L.map(
+                "map_adc75d2f2dc9d90ef85b5ba51b02360d",
+                {
+                    center: [38.5449, -121.7405],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_00d2a993750cb96ce66f29f47b7d2360 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_00d2a993750cb96ce66f29f47b7d2360.addTo(map_adc75d2f2dc9d90ef85b5ba51b02360d);
+        
+    
+            var feature_group_14e10a53ca6939a1596ba672c827458c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_abef68868349439fb97acf4f8259986d = L.circleMarker(
+                [38.5481719, -121.7603836],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_b1dbe5e4abcaafd289cde4f8b9198f48 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_728b50a1c4152c73734b7e66fcc83d60 = $(`<div id="html_728b50a1c4152c73734b7e66fcc83d60" style="width: 100.0%; height: 100.0%;">     <b>Sycamore Lane Apartments</b><br>     ⭐ Rating: 4.9 from (204) ratings<br>     📍 614 Sycamore Ln, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 20 mins     </div>`)[0];
+                popup_b1dbe5e4abcaafd289cde4f8b9198f48.setContent(html_728b50a1c4152c73734b7e66fcc83d60);
+            
+        
+
+        circle_marker_abef68868349439fb97acf4f8259986d.bindPopup(popup_b1dbe5e4abcaafd289cde4f8b9198f48)
+        ;
+
+        
+    
+    
+            var circle_marker_25ee7c88287410f84b5342ac1c3e12e3 = L.circleMarker(
+                [38.5420494, -121.7355041],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_80597c3f750952e3b162cfcf80c462c8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0f1da1c4ab1fbaefa0b7a183a4439d45 = $(`<div id="html_0f1da1c4ab1fbaefa0b7a183a4439d45" style="width: 100.0%; height: 100.0%;">     <b>Lexington Apartments</b><br>     ⭐ Rating: 4.4 from (108) ratings<br>     📍 1100 Olive Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 29 mins     </div>`)[0];
+                popup_80597c3f750952e3b162cfcf80c462c8.setContent(html_0f1da1c4ab1fbaefa0b7a183a4439d45);
+            
+        
+
+        circle_marker_25ee7c88287410f84b5342ac1c3e12e3.bindPopup(popup_80597c3f750952e3b162cfcf80c462c8)
+        ;
+
+        
+    
+    
+            var circle_marker_3473aa973fcd4b9e295edb3f7a969770 = L.circleMarker(
+                [38.5614166, -121.7565796],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_604416a7327be51d928eb1afe3c8c90c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_67b56f10b424fc75c2d58299cdc29eb2 = $(`<div id="html_67b56f10b424fc75c2d58299cdc29eb2" style="width: 100.0%; height: 100.0%;">     <b>Aggie Square Apartments</b><br>     ⭐ Rating: 4.9 from (31) ratings<br>     📍 644 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 43 mins     </div>`)[0];
+                popup_604416a7327be51d928eb1afe3c8c90c.setContent(html_67b56f10b424fc75c2d58299cdc29eb2);
+            
+        
+
+        circle_marker_3473aa973fcd4b9e295edb3f7a969770.bindPopup(popup_604416a7327be51d928eb1afe3c8c90c)
+        ;
+
+        
+    
+    
+            var circle_marker_40559a59f0f9bb1e591d1ec68825071f = L.circleMarker(
+                [38.5473607, -121.7699505],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_7dd939acd55f35560e2860e695675242 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eaf78d7e79c62af7741ac5b0855ae2b5 = $(`<div id="html_eaf78d7e79c62af7741ac5b0855ae2b5" style="width: 100.0%; height: 100.0%;">     <b>Sundance Apartments</b><br>     ⭐ Rating: 4.3 from (24) ratings<br>     📍 510 Arthur St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 32 mins     </div>`)[0];
+                popup_7dd939acd55f35560e2860e695675242.setContent(html_eaf78d7e79c62af7741ac5b0855ae2b5);
+            
+        
+
+        circle_marker_40559a59f0f9bb1e591d1ec68825071f.bindPopup(popup_7dd939acd55f35560e2860e695675242)
+        ;
+
+        
+    
+    
+            var circle_marker_6c71d3dcbc608a1966cec1033627d018 = L.circleMarker(
+                [38.5436955, -121.7338593],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_4717ba14e7d4609a8181f22f8447f118 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_04eaaf83ffe5d1e01505c4638f16658b = $(`<div id="html_04eaaf83ffe5d1e01505c4638f16658b" style="width: 100.0%; height: 100.0%;">     <b>The Arbors</b><br>     ⭐ Rating: 4.8 from (28) ratings<br>     📍 1280 Olive Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 32 mins     </div>`)[0];
+                popup_4717ba14e7d4609a8181f22f8447f118.setContent(html_04eaaf83ffe5d1e01505c4638f16658b);
+            
+        
+
+        circle_marker_6c71d3dcbc608a1966cec1033627d018.bindPopup(popup_4717ba14e7d4609a8181f22f8447f118)
+        ;
+
+        
+    
+    
+            var circle_marker_7a1656d627232e1e01cd0eada215b3c5 = L.circleMarker(
+                [38.5488044, -121.7240223],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_9f63091aef647abb83298c6e7bdf21a1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b5457006628a6890275bbc52e6b33402 = $(`<div id="html_b5457006628a6890275bbc52e6b33402" style="width: 100.0%; height: 100.0%;">     <b>Sterling 5th Street</b><br>     ⭐ Rating: 4.2 from (144) ratings<br>     📍 2100 5th St, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 50 mins     </div>`)[0];
+                popup_9f63091aef647abb83298c6e7bdf21a1.setContent(html_b5457006628a6890275bbc52e6b33402);
+            
+        
+
+        circle_marker_7a1656d627232e1e01cd0eada215b3c5.bindPopup(popup_9f63091aef647abb83298c6e7bdf21a1)
+        ;
+
+        
+    
+    
+            var circle_marker_144de35efa6a499c19e2749542583ea6 = L.circleMarker(
+                [38.5450018, -121.7639262],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_14ee3142f9ddfb9b556b49ad89d8fd4b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cdd7ffabec86bc416dabc54bfc9addd8 = $(`<div id="html_cdd7ffabec86bc416dabc54bfc9addd8" style="width: 100.0%; height: 100.0%;">     <b>Russell Park Apartments</b><br>     ⭐ Rating: 4.6 from (14) ratings<br>     📍 400 Russell Park, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 19 mins     </div>`)[0];
+                popup_14ee3142f9ddfb9b556b49ad89d8fd4b.setContent(html_cdd7ffabec86bc416dabc54bfc9addd8);
+            
+        
+
+        circle_marker_144de35efa6a499c19e2749542583ea6.bindPopup(popup_14ee3142f9ddfb9b556b49ad89d8fd4b)
+        ;
+
+        
+    
+    
+            var circle_marker_987cdc271b17065d5b1be347159e23af = L.circleMarker(
+                [38.5455559, -121.7233897],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_1eea878e54c696dad6aae7e8b53035ef = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bc1315195671357befafba066becbfdd = $(`<div id="html_bc1315195671357befafba066becbfdd" style="width: 100.0%; height: 100.0%;">     <b>Axis at Davis</b><br>     ⭐ Rating: 4.7 from (36) ratings<br>     📍 2555 Research Park Dr, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 49 mins     </div>`)[0];
+                popup_1eea878e54c696dad6aae7e8b53035ef.setContent(html_bc1315195671357befafba066becbfdd);
+            
+        
+
+        circle_marker_987cdc271b17065d5b1be347159e23af.bindPopup(popup_1eea878e54c696dad6aae7e8b53035ef)
+        ;
+
+        
+    
+    
+            var circle_marker_b262836e57f91e5bc24e27dc1f8018a7 = L.circleMarker(
+                [38.5418577, -121.7310658],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_5f4af68fc75226069d88e3d28bb050d7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7bed3b8e9771de2aacd953f1986acc5a = $(`<div id="html_7bed3b8e9771de2aacd953f1986acc5a" style="width: 100.0%; height: 100.0%;">     <b>Greenhaus</b><br>     ⭐ Rating: 5.0 from (16) ratings<br>     📍 1720 Research Park Dr, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 37 mins     </div>`)[0];
+                popup_5f4af68fc75226069d88e3d28bb050d7.setContent(html_7bed3b8e9771de2aacd953f1986acc5a);
+            
+        
+
+        circle_marker_b262836e57f91e5bc24e27dc1f8018a7.bindPopup(popup_5f4af68fc75226069d88e3d28bb050d7)
+        ;
+
+        
+    
+    
+            var circle_marker_d646bb343e74cd7579b019696114ff4e = L.circleMarker(
+                [38.5489369, -121.6970935],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_15708b7f4c05d38c0f35dc8a00f30dd9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b84eb85bd32fa8cc23f020cca3c5971b = $(`<div id="html_b84eb85bd32fa8cc23f020cca3c5971b" style="width: 100.0%; height: 100.0%;">     <b>Meadow Ridge</b><br>     ⭐ Rating: 4.7 from (39) ratings<br>     📍 4447 Cowell Blvd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 84 mins     </div>`)[0];
+                popup_15708b7f4c05d38c0f35dc8a00f30dd9.setContent(html_b84eb85bd32fa8cc23f020cca3c5971b);
+            
+        
+
+        circle_marker_d646bb343e74cd7579b019696114ff4e.bindPopup(popup_15708b7f4c05d38c0f35dc8a00f30dd9)
+        ;
+
+        
+    
+    
+            var circle_marker_dd2874e1e367ac6df8a782311b723135 = L.circleMarker(
+                [38.5411742, -121.7621451],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_d82c16a96a1dbf4ad23e96f8f4a17a04 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c65f0128662fd9bc553237eaee71be4b = $(`<div id="html_c65f0128662fd9bc553237eaee71be4b" style="width: 100.0%; height: 100.0%;">     <b>The Colleges at La Rue Apartments</b><br>     ⭐ Rating: 4.5 from (22) ratings<br>     📍 164 Orchard Park Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 11 mins     </div>`)[0];
+                popup_d82c16a96a1dbf4ad23e96f8f4a17a04.setContent(html_c65f0128662fd9bc553237eaee71be4b);
+            
+        
+
+        circle_marker_dd2874e1e367ac6df8a782311b723135.bindPopup(popup_d82c16a96a1dbf4ad23e96f8f4a17a04)
+        ;
+
+        
+    
+    
+            var circle_marker_49a1e3df64c46240b7d0385e691c8041 = L.circleMarker(
+                [38.5603795, -121.7875684],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_980309f071246bec61bc18c276fca028 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_00d2dff5b71a46739669d8ecb0a11033 = $(`<div id="html_00d2dff5b71a46739669d8ecb0a11033" style="width: 100.0%; height: 100.0%;">     <b>The Willows</b><br>     ⭐ Rating: 4.6 from (36) ratings<br>     📍 1959 Lake Blvd, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 65 mins     </div>`)[0];
+                popup_980309f071246bec61bc18c276fca028.setContent(html_00d2dff5b71a46739669d8ecb0a11033);
+            
+        
+
+        circle_marker_49a1e3df64c46240b7d0385e691c8041.bindPopup(popup_980309f071246bec61bc18c276fca028)
+        ;
+
+        
+    
+    
+            var circle_marker_cf02d821b9d02b13acffacd5339435e6 = L.circleMarker(
+                [38.5626823, -121.759485],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_c7f484586b0f99e23b953d996c3f505c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e6a9044fc5fba1a378a36e00b17414cc = $(`<div id="html_e6a9044fc5fba1a378a36e00b17414cc" style="width: 100.0%; height: 100.0%;">     <b>Chautauqua Apartments</b><br>     ⭐ Rating: 4.8 from (4) ratings<br>     📍 717 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 43 mins     </div>`)[0];
+                popup_c7f484586b0f99e23b953d996c3f505c.setContent(html_e6a9044fc5fba1a378a36e00b17414cc);
+            
+        
+
+        circle_marker_cf02d821b9d02b13acffacd5339435e6.bindPopup(popup_c7f484586b0f99e23b953d996c3f505c)
+        ;
+
+        
+    
+    
+            var circle_marker_f4f3acfd481ed94e3c8f6f39aedf3d57 = L.circleMarker(
+                [38.5536994, -121.7859725],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_9dba33544e7d8e3c0ac214a1c4150736 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_91eba575314283a6c50c1501100cc2da = $(`<div id="html_91eba575314283a6c50c1501100cc2da" style="width: 100.0%; height: 100.0%;">     <b>The Grove at Davis</b><br>     ⭐ Rating: 4.5 from (17) ratings<br>     📍 1333 Arlington Blvd, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 53 mins     </div>`)[0];
+                popup_9dba33544e7d8e3c0ac214a1c4150736.setContent(html_91eba575314283a6c50c1501100cc2da);
+            
+        
+
+        circle_marker_f4f3acfd481ed94e3c8f6f39aedf3d57.bindPopup(popup_9dba33544e7d8e3c0ac214a1c4150736)
+        ;
+
+        
+    
+    
+            var circle_marker_0cb6263cede5289531cf8aee085dc50c = L.circleMarker(
+                [38.5591733, -121.7551798],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_466a9e03fb78d8d1b9d1e6225ccbceb8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_011cc8b29e238dac222077e1dd94e600 = $(`<div id="html_011cc8b29e238dac222077e1dd94e600" style="width: 100.0%; height: 100.0%;">     <b>Anderson Place Apartments</b><br>     ⭐ Rating: 4.1 from (39) ratings<br>     📍 1850 Hanover Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 40 mins     </div>`)[0];
+                popup_466a9e03fb78d8d1b9d1e6225ccbceb8.setContent(html_011cc8b29e238dac222077e1dd94e600);
+            
+        
+
+        circle_marker_0cb6263cede5289531cf8aee085dc50c.bindPopup(popup_466a9e03fb78d8d1b9d1e6225ccbceb8)
+        ;
+
+        
+    
+    
+            var circle_marker_054f0406a84214cc9f9bfe8be679cfd4 = L.circleMarker(
+                [38.5601501, -121.7594711],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_fd3626a6e25ba8d954ccf6337949ea31 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_44bd6a238894918e16dbe88fae0954d9 = $(`<div id="html_44bd6a238894918e16dbe88fae0954d9" style="width: 100.0%; height: 100.0%;">     <b>The Drake and Anderson Court Apartments</b><br>     ⭐ Rating: 4.2 from (20) ratings<br>     📍 1905 Anderson Rd, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 38 mins     </div>`)[0];
+                popup_fd3626a6e25ba8d954ccf6337949ea31.setContent(html_44bd6a238894918e16dbe88fae0954d9);
+            
+        
+
+        circle_marker_054f0406a84214cc9f9bfe8be679cfd4.bindPopup(popup_fd3626a6e25ba8d954ccf6337949ea31)
+        ;
+
+        
+    
+    
+            var circle_marker_9845d9945cf1af06c2bf2d112f89cc18 = L.circleMarker(
+                [38.5485104, -121.7669227],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_34c00e5baedfd2900b81a4883e8c0b5d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4727d1bddf995d7803b347c142fb29cf = $(`<div id="html_4727d1bddf995d7803b347c142fb29cf" style="width: 100.0%; height: 100.0%;">     <b>8th & Wake</b><br>     ⭐ Rating: 4.1 from (38) ratings<br>     📍 1440 Wake Forest Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 26 mins     </div>`)[0];
+                popup_34c00e5baedfd2900b81a4883e8c0b5d.setContent(html_4727d1bddf995d7803b347c142fb29cf);
+            
+        
+
+        circle_marker_9845d9945cf1af06c2bf2d112f89cc18.bindPopup(popup_34c00e5baedfd2900b81a4883e8c0b5d)
+        ;
+
+        
+    
+    
+            var circle_marker_1542d89100e2c7df2eec71b2038212d7 = L.circleMarker(
+                [38.5520794, -121.740753],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_0fc55419af743899a3b4623b01912866 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ef993226694ed181892fdc47ed3eaa18 = $(`<div id="html_ef993226694ed181892fdc47ed3eaa18" style="width: 100.0%; height: 100.0%;">     <b>Boardwalk Town Homes</b><br>     ⭐ Rating: 4.7 from (38) ratings<br>     📍 805 H St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 37 mins     </div>`)[0];
+                popup_0fc55419af743899a3b4623b01912866.setContent(html_ef993226694ed181892fdc47ed3eaa18);
+            
+        
+
+        circle_marker_1542d89100e2c7df2eec71b2038212d7.bindPopup(popup_0fc55419af743899a3b4623b01912866)
+        ;
+
+        
+    
+    
+            var circle_marker_23b6258c8afe050c295c90fe47a63fbf = L.circleMarker(
+                [38.5623164, -121.7582285],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_5b035b9525e38c32e2266c8af0c4b5fb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d351daebe719843cd8e5cd7d75b95fd4 = $(`<div id="html_d351daebe719843cd8e5cd7d75b95fd4" style="width: 100.0%; height: 100.0%;">     <b>Casitas</b><br>     ⭐ Rating: 4.1 from (10) ratings<br>     📍 717 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 41 mins     </div>`)[0];
+                popup_5b035b9525e38c32e2266c8af0c4b5fb.setContent(html_d351daebe719843cd8e5cd7d75b95fd4);
+            
+        
+
+        circle_marker_23b6258c8afe050c295c90fe47a63fbf.bindPopup(popup_5b035b9525e38c32e2266c8af0c4b5fb)
+        ;
+
+        
+    
+    
+            var circle_marker_3133132f4ef783d67d9e00a84bff043b = L.circleMarker(
+                [38.561521, -121.746218],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_89b6bdb98a564a24f7398efe822facdd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d5b5e24556f8a812722f8c6b0e1529f3 = $(`<div id="html_d5b5e24556f8a812722f8c6b0e1529f3" style="width: 100.0%; height: 100.0%;">     <b>Suntree Apartments</b><br>     ⭐ Rating: 4.4 from (14) ratings<br>     📍 2033 F St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 48 mins     </div>`)[0];
+                popup_89b6bdb98a564a24f7398efe822facdd.setContent(html_d5b5e24556f8a812722f8c6b0e1529f3);
+            
+        
+
+        circle_marker_3133132f4ef783d67d9e00a84bff043b.bindPopup(popup_89b6bdb98a564a24f7398efe822facdd)
+        ;
+
+        
+    
+    
+            var circle_marker_66a227f1c0b902c07fa4e653096bd2b6 = L.circleMarker(
+                [38.560068, -121.771035],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_2bffa0764d028fb69ef74df8cb7c84ef = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7b47fc24424ca4ae31d6ba0252837223 = $(`<div id="html_7b47fc24424ca4ae31d6ba0252837223" style="width: 100.0%; height: 100.0%;">     <b>Adobe At Evergreen Apartments</b><br>     ⭐ Rating: 4.1 from (26) ratings<br>     📍 1500 Shasta Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 46 mins     </div>`)[0];
+                popup_2bffa0764d028fb69ef74df8cb7c84ef.setContent(html_7b47fc24424ca4ae31d6ba0252837223);
+            
+        
+
+        circle_marker_66a227f1c0b902c07fa4e653096bd2b6.bindPopup(popup_2bffa0764d028fb69ef74df8cb7c84ef)
+        ;
+
+        
+    
+    
+            var circle_marker_12524f9fcb2db237d187459f1926ee24 = L.circleMarker(
+                [38.5617782, -121.7419154],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_e4fa7360b5e85a3c35f305cb953a1cb4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f4639d506032efaf8054414b028aa498 = $(`<div id="html_f4639d506032efaf8054414b028aa498" style="width: 100.0%; height: 100.0%;">     <b>MarCo at the Cannery Apartments</b><br>     ⭐ Rating: 4.4 from (10) ratings<br>     📍 2500 Cannery Loop, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 56 mins     </div>`)[0];
+                popup_e4fa7360b5e85a3c35f305cb953a1cb4.setContent(html_f4639d506032efaf8054414b028aa498);
+            
+        
+
+        circle_marker_12524f9fcb2db237d187459f1926ee24.bindPopup(popup_e4fa7360b5e85a3c35f305cb953a1cb4)
+        ;
+
+        
+    
+    
+            var circle_marker_eb084d97224044ef379515cad3a01245 = L.circleMarker(
+                [38.5600627, -121.7414117],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_e6b27229eeac7de33aedebeb96ee9697 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4bfac9f8f176b5ba24633a27994d112b = $(`<div id="html_4bfac9f8f176b5ba24633a27994d112b" style="width: 100.0%; height: 100.0%;">     <b>Cranbrook Apartments</b><br>     ⭐ Rating: 4.1 from (49) ratings<br>     📍 955 Cranbrook Ct, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 49 mins     </div>`)[0];
+                popup_e6b27229eeac7de33aedebeb96ee9697.setContent(html_4bfac9f8f176b5ba24633a27994d112b);
+            
+        
+
+        circle_marker_eb084d97224044ef379515cad3a01245.bindPopup(popup_e6b27229eeac7de33aedebeb96ee9697)
+        ;
+
+        
+    
+    
+            var circle_marker_f642881aa8cbbb3e4b4c56342703509f = L.circleMarker(
+                [38.5450185, -121.7638713],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_8543609e244fa5050dcffe47dd157f79 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e341d13e8be18dbb907f8bc14a37984c = $(`<div id="html_e341d13e8be18dbb907f8bc14a37984c" style="width: 100.0%; height: 100.0%;">     <b>Atriums at La Rue Park</b><br>     ⭐ Rating: 4.6 from (9) ratings<br>     📍 400 Russell Park, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 19 mins     </div>`)[0];
+                popup_8543609e244fa5050dcffe47dd157f79.setContent(html_e341d13e8be18dbb907f8bc14a37984c);
+            
+        
+
+        circle_marker_f642881aa8cbbb3e4b4c56342703509f.bindPopup(popup_8543609e244fa5050dcffe47dd157f79)
+        ;
+
+        
+    
+    
+            var circle_marker_89d118833e52c446f624f53f4495958b = L.circleMarker(
+                [38.5528545, -121.7275174],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_14a54a91462cc2e536f9705f25bdd53d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f11ed54a3531913dfbe00c0032fcaf4f = $(`<div id="html_f11ed54a3531913dfbe00c0032fcaf4f" style="width: 100.0%; height: 100.0%;">     <b>Cascade Apartments</b><br>     ⭐ Rating: 4.6 from (5) ratings<br>     📍 771 Pole Line Rd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 52 mins     </div>`)[0];
+                popup_14a54a91462cc2e536f9705f25bdd53d.setContent(html_f11ed54a3531913dfbe00c0032fcaf4f);
+            
+        
+
+        circle_marker_89d118833e52c446f624f53f4495958b.bindPopup(popup_14a54a91462cc2e536f9705f25bdd53d)
+        ;
+
+        
+    
+    
+            var circle_marker_18bb3f9d259a0537b7b74f10548a6db5 = L.circleMarker(
+                [38.5657235, -121.7660839],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_094f7800258e3fd40d83e66aceb0cf5c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_948b2e46c1699253c754ab62b368acd0 = $(`<div id="html_948b2e46c1699253c754ab62b368acd0" style="width: 100.0%; height: 100.0%;">     <b>Chaparral Apartments</b><br>     ⭐ Rating: 4.5 from (15) ratings<br>     📍 2689 Sycamore Ln, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 50 mins     </div>`)[0];
+                popup_094f7800258e3fd40d83e66aceb0cf5c.setContent(html_948b2e46c1699253c754ab62b368acd0);
+            
+        
+
+        circle_marker_18bb3f9d259a0537b7b74f10548a6db5.bindPopup(popup_094f7800258e3fd40d83e66aceb0cf5c)
+        ;
+
+        
+    
+    
+            var circle_marker_fd53c26adb1a30bd58efd7e73bd2c514 = L.circleMarker(
+                [38.548475, -121.7214575],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_98bbeffcb8ae88953ff54b5fa7be3833 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b345aab26668c61aafaf1135c45b07dc = $(`<div id="html_b345aab26668c61aafaf1135c45b07dc" style="width: 100.0%; height: 100.0%;">     <b>Davisville Management Company</b><br>     ⭐ Rating: 5.0 from (6) ratings<br>     📍 2525 2nd St, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 55 mins     </div>`)[0];
+                popup_98bbeffcb8ae88953ff54b5fa7be3833.setContent(html_b345aab26668c61aafaf1135c45b07dc);
+            
+        
+
+        circle_marker_fd53c26adb1a30bd58efd7e73bd2c514.bindPopup(popup_98bbeffcb8ae88953ff54b5fa7be3833)
+        ;
+
+        
+    
+    
+            var circle_marker_a4bd05f1a701c756c6b36eda07cff678 = L.circleMarker(
+                [38.5558814, -121.7869249],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_9ca9065ca03a7770dc6d8479e7fbcc2b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_88eef8aa9ae4469dcea0e45bbc826c2e = $(`<div id="html_88eef8aa9ae4469dcea0e45bbc826c2e" style="width: 100.0%; height: 100.0%;">     <b>Eastlake Apartments</b><br>     ⭐ Rating: 4.5 from (15) ratings<br>     📍 1420 Lake Blvd, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 57 mins     </div>`)[0];
+                popup_9ca9065ca03a7770dc6d8479e7fbcc2b.setContent(html_88eef8aa9ae4469dcea0e45bbc826c2e);
+            
+        
+
+        circle_marker_a4bd05f1a701c756c6b36eda07cff678.bindPopup(popup_9ca9065ca03a7770dc6d8479e7fbcc2b)
+        ;
+
+        
+    
+    
+            var circle_marker_7f58e405cea2b6eb82f9861ca6136ec8 = L.circleMarker(
+                [38.5627999, -121.7645154],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_14e10a53ca6939a1596ba672c827458c);
+        
+    
+        var popup_2a3772ba12dbd452fe429449d1f1631b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_14df0efc6d617d2197f62cc42bd7ccf7 = $(`<div id="html_14df0efc6d617d2197f62cc42bd7ccf7" style="width: 100.0%; height: 100.0%;">     <b>Pepperwood</b><br>     ⭐ Rating: 5.0 from (4) ratings<br>     📍 2222 Sycamore Ln, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 46 mins     </div>`)[0];
+                popup_2a3772ba12dbd452fe429449d1f1631b.setContent(html_14df0efc6d617d2197f62cc42bd7ccf7);
+            
+        
+
+        circle_marker_7f58e405cea2b6eb82f9861ca6136ec8.bindPopup(popup_2a3772ba12dbd452fe429449d1f1631b)
+        ;
+
+        
+    
+    
+            feature_group_14e10a53ca6939a1596ba672c827458c.addTo(map_adc75d2f2dc9d90ef85b5ba51b02360d);
+        
+    
+            var feature_group_ddc975fa051f2132703464b5a16b0a50 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_7ea7f09f5f952763eb4e21d495443928 = L.circleMarker(
+                [38.539514, -121.728956],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_c2fefc1d0c1b7a29b8e82d483548b74c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_155f779e9868d6799da00ee700cc1c58 = $(`<div id="html_155f779e9868d6799da00ee700cc1c58" style="width: 100.0%; height: 100.0%;">     <b>Tanglewood at Davis Apartments</b><br>     ⭐ Rating: 3.7 from (123) ratings<br>     📍 1880 Cowell Blvd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 36 mins     </div>`)[0];
+                popup_c2fefc1d0c1b7a29b8e82d483548b74c.setContent(html_155f779e9868d6799da00ee700cc1c58);
+            
+        
+
+        circle_marker_7ea7f09f5f952763eb4e21d495443928.bindPopup(popup_c2fefc1d0c1b7a29b8e82d483548b74c)
+        ;
+
+        
+    
+    
+            var circle_marker_231d5051f5ca96434b592163d4c1f7f9 = L.circleMarker(
+                [38.5469483, -121.7646911],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_80d441054c0bf746857846337385924d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0282bda103b2963a9dd1411e2fd754b7 = $(`<div id="html_0282bda103b2963a9dd1411e2fd754b7" style="width: 100.0%; height: 100.0%;">     <b>Identity Davis</b><br>     ⭐ Rating: 3.9 from (129) ratings<br>     📍 525 Oxford Cir, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 22 mins     </div>`)[0];
+                popup_80d441054c0bf746857846337385924d.setContent(html_0282bda103b2963a9dd1411e2fd754b7);
+            
+        
+
+        circle_marker_231d5051f5ca96434b592163d4c1f7f9.bindPopup(popup_80d441054c0bf746857846337385924d)
+        ;
+
+        
+    
+    
+            var circle_marker_114f9aaca80c8707a3c1953dff6ff4fd = L.circleMarker(
+                [38.5504359, -121.727723],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_cefe82f2466508dbd0c175f122197541 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1c1b39246e44e1ec32915d2bcda0f546 = $(`<div id="html_1c1b39246e44e1ec32915d2bcda0f546" style="width: 100.0%; height: 100.0%;">     <b>Cambridge House</b><br>     ⭐ Rating: 3.5 from (53) ratings<br>     📍 619 Pole Line Rd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 49 mins     </div>`)[0];
+                popup_cefe82f2466508dbd0c175f122197541.setContent(html_1c1b39246e44e1ec32915d2bcda0f546);
+            
+        
+
+        circle_marker_114f9aaca80c8707a3c1953dff6ff4fd.bindPopup(popup_cefe82f2466508dbd0c175f122197541)
+        ;
+
+        
+    
+    
+            var circle_marker_788d0b964f2564531abf58146d417fc4 = L.circleMarker(
+                [38.5469777, -121.7625099],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_d6725e40a81fb5a4e388015f364123b9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6407cee693dc2687983d1c4581cc4172 = $(`<div id="html_6407cee693dc2687983d1c4581cc4172" style="width: 100.0%; height: 100.0%;">     <b>University Court</b><br>     ⭐ Rating: 3.9 from (109) ratings<br>     📍 515 Sycamore Ln, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 21 mins     </div>`)[0];
+                popup_d6725e40a81fb5a4e388015f364123b9.setContent(html_6407cee693dc2687983d1c4581cc4172);
+            
+        
+
+        circle_marker_788d0b964f2564531abf58146d417fc4.bindPopup(popup_d6725e40a81fb5a4e388015f364123b9)
+        ;
+
+        
+    
+    
+            var circle_marker_e5c43b1a5ecc6d2b277d13831d35ae2a = L.circleMarker(
+                [38.5508073, -121.7689185],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_e68d445bb7add25d455baf64f3536b6e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_953e2c51e8783c17a35c34252b9f3745 = $(`<div id="html_953e2c51e8783c17a35c34252b9f3745" style="width: 100.0%; height: 100.0%;">     <b>Westwood</b><br>     ⭐ Rating: 3.2 from (17) ratings<br>     📍 800 Adams St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 36 mins     </div>`)[0];
+                popup_e68d445bb7add25d455baf64f3536b6e.setContent(html_953e2c51e8783c17a35c34252b9f3745);
+            
+        
+
+        circle_marker_e5c43b1a5ecc6d2b277d13831d35ae2a.bindPopup(popup_e68d445bb7add25d455baf64f3536b6e)
+        ;
+
+        
+    
+    
+            var circle_marker_0c750837c881e7368b251c2ffa5fe20c = L.circleMarker(
+                [38.5622373, -121.7631622],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_ab2e40f325b44c74aec5bd16c4437053 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0885b1d39bb9d36cdd8cae0b22a20397 = $(`<div id="html_0885b1d39bb9d36cdd8cae0b22a20397" style="width: 100.0%; height: 100.0%;">     <b>Fountain Circle Townhomes</b><br>     ⭐ Rating: 3.4 from (19) ratings<br>     📍 1213 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 44 mins     </div>`)[0];
+                popup_ab2e40f325b44c74aec5bd16c4437053.setContent(html_0885b1d39bb9d36cdd8cae0b22a20397);
+            
+        
+
+        circle_marker_0c750837c881e7368b251c2ffa5fe20c.bindPopup(popup_ab2e40f325b44c74aec5bd16c4437053)
+        ;
+
+        
+    
+    
+            var circle_marker_993c2b4af8bc7f8e69f00f31d5575fa5 = L.circleMarker(
+                [38.5514542, -121.7447921],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_f00a6a64c48deda15dffa1baa55ca669 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6c3db34bb656c41c65187bc23d94fb4d = $(`<div id="html_6c3db34bb656c41c65187bc23d94fb4d" style="width: 100.0%; height: 100.0%;">     <b>Viking Apartments</b><br>     ⭐ Rating: 4.0 from (9) ratings<br>     📍 801 D St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 32 mins     </div>`)[0];
+                popup_f00a6a64c48deda15dffa1baa55ca669.setContent(html_6c3db34bb656c41c65187bc23d94fb4d);
+            
+        
+
+        circle_marker_993c2b4af8bc7f8e69f00f31d5575fa5.bindPopup(popup_f00a6a64c48deda15dffa1baa55ca669)
+        ;
+
+        
+    
+    
+            var circle_marker_dd29ccf4ff3e1d582a8944a6a5ea7b4e = L.circleMarker(
+                [38.543056, -121.7357405],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_adc06529fee6cbae82dfd365180d4058 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_af44b84b9fcfb8234ab509ae160d2d0d = $(`<div id="html_af44b84b9fcfb8234ab509ae160d2d0d" style="width: 100.0%; height: 100.0%;">     <b>Ryder on Olive</b><br>     ⭐ Rating: 4.0 from (193) ratings<br>     📍 1133 Olive Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 29 mins     </div>`)[0];
+                popup_adc06529fee6cbae82dfd365180d4058.setContent(html_af44b84b9fcfb8234ab509ae160d2d0d);
+            
+        
+
+        circle_marker_dd29ccf4ff3e1d582a8944a6a5ea7b4e.bindPopup(popup_adc06529fee6cbae82dfd365180d4058)
+        ;
+
+        
+    
+    
+            var circle_marker_9e3f785ec2f6d59fa53904b8ab5bcf9f = L.circleMarker(
+                [38.5613515, -121.7518203],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_10713636c887dd7bcc4eed0844f9128c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3bd815a99296084e189a71508338a759 = $(`<div id="html_3bd815a99296084e189a71508338a759" style="width: 100.0%; height: 100.0%;">     <b>Alvarado Parkside Apartments</b><br>     ⭐ Rating: 3.8 from (18) ratings<br>     📍 520 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 44 mins     </div>`)[0];
+                popup_10713636c887dd7bcc4eed0844f9128c.setContent(html_3bd815a99296084e189a71508338a759);
+            
+        
+
+        circle_marker_9e3f785ec2f6d59fa53904b8ab5bcf9f.bindPopup(popup_10713636c887dd7bcc4eed0844f9128c)
+        ;
+
+        
+    
+    
+            var circle_marker_4b78803477e74235e19dd5022f050742 = L.circleMarker(
+                [38.538311, -121.724678],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_64d958f9b58b0711c495352758d18608 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cd553d23943d55aec1d085cb99fc0856 = $(`<div id="html_cd553d23943d55aec1d085cb99fc0856" style="width: 100.0%; height: 100.0%;">     <b>Avalon Apartments</b><br>     ⭐ Rating: 3.8 from (18) ratings<br>     📍 1617 Valdora St, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 45 mins     </div>`)[0];
+                popup_64d958f9b58b0711c495352758d18608.setContent(html_cd553d23943d55aec1d085cb99fc0856);
+            
+        
+
+        circle_marker_4b78803477e74235e19dd5022f050742.bindPopup(popup_64d958f9b58b0711c495352758d18608)
+        ;
+
+        
+    
+    
+            var circle_marker_f0bec5abcdf4e88d5f16b51cf4c5db65 = L.circleMarker(
+                [38.5501438, -121.7034486],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_b03edb843d2125018ecd20d110e997ab = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_07e8386202e5bdee1cb014f301a5ee11 = $(`<div id="html_07e8386202e5bdee1cb014f301a5ee11" style="width: 100.0%; height: 100.0%;">     <b>Celeste Apartments</b><br>     ⭐ Rating: 3.4 from (97) ratings<br>     📍 3820 Chiles Rd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 75 mins     </div>`)[0];
+                popup_b03edb843d2125018ecd20d110e997ab.setContent(html_07e8386202e5bdee1cb014f301a5ee11);
+            
+        
+
+        circle_marker_f0bec5abcdf4e88d5f16b51cf4c5db65.bindPopup(popup_b03edb843d2125018ecd20d110e997ab)
+        ;
+
+        
+    
+    
+            var circle_marker_d2f7f3399e6000ad25a36751868c7b07 = L.circleMarker(
+                [38.5485591, -121.7653588],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_21ab68f314f366d57057fff0ab9724c6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7a706f896b459b984e197156ac3457ea = $(`<div id="html_7a706f896b459b984e197156ac3457ea" style="width: 100.0%; height: 100.0%;">     <b>Sherwood & Forest Arms Apartments</b><br>     ⭐ Rating: 3.7 from (6) ratings<br>     📍 1411 Wake Forest Dr, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 25 mins     </div>`)[0];
+                popup_21ab68f314f366d57057fff0ab9724c6.setContent(html_7a706f896b459b984e197156ac3457ea);
+            
+        
+
+        circle_marker_d2f7f3399e6000ad25a36751868c7b07.bindPopup(popup_21ab68f314f366d57057fff0ab9724c6)
+        ;
+
+        
+    
+    
+            var circle_marker_025829d85b21698e01dbc6e1150203b2 = L.circleMarker(
+                [38.5551655, -121.7424769],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_7a1a3d69e483509de012326c399510a6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ace6065785263fa5a0eb2785abbc2c1a = $(`<div id="html_ace6065785263fa5a0eb2785abbc2c1a" style="width: 100.0%; height: 100.0%;">     <b>Academy Lane</b><br>     ⭐ Rating: 3.0 from (44) ratings<br>     📍 1124 F St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 39 mins     </div>`)[0];
+                popup_7a1a3d69e483509de012326c399510a6.setContent(html_ace6065785263fa5a0eb2785abbc2c1a);
+            
+        
+
+        circle_marker_025829d85b21698e01dbc6e1150203b2.bindPopup(popup_7a1a3d69e483509de012326c399510a6)
+        ;
+
+        
+    
+    
+            var circle_marker_2da4defe73a6b9173ba7f22f5ed752a2 = L.circleMarker(
+                [38.5536155, -121.7400588],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_5cc2da2ce187dfc5ba52482bd84f758c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_23afd854c8664a590bca76509f4932f8 = $(`<div id="html_23afd854c8664a590bca76509f4932f8" style="width: 100.0%; height: 100.0%;">     <b>The Spoke</b><br>     ⭐ Rating: 3.5 from (246) ratings<br>     📍 801 J St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 41 mins     </div>`)[0];
+                popup_5cc2da2ce187dfc5ba52482bd84f758c.setContent(html_23afd854c8664a590bca76509f4932f8);
+            
+        
+
+        circle_marker_2da4defe73a6b9173ba7f22f5ed752a2.bindPopup(popup_5cc2da2ce187dfc5ba52482bd84f758c)
+        ;
+
+        
+    
+    
+            var circle_marker_a6df304f9c7d024e4799e511a70099f9 = L.circleMarker(
+                [38.5366114, -121.7317467],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_23350fd3bac53b59a46eee34554a02b2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e1100364739fdb6124e69aceb6018e72 = $(`<div id="html_e1100364739fdb6124e69aceb6018e72" style="width: 100.0%; height: 100.0%;">     <b>DaVinci</b><br>     ⭐ Rating: 3.5 from (35) ratings<br>     📍 1666 Da Vinci Ct, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 37 mins     </div>`)[0];
+                popup_23350fd3bac53b59a46eee34554a02b2.setContent(html_e1100364739fdb6124e69aceb6018e72);
+            
+        
+
+        circle_marker_a6df304f9c7d024e4799e511a70099f9.bindPopup(popup_23350fd3bac53b59a46eee34554a02b2)
+        ;
+
+        
+    
+    
+            var circle_marker_b3aa9243053d6c337f55f8c5fb72a4b8 = L.circleMarker(
+                [38.5616868, -121.7629517],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_0a01596fc50c87d4cc8833d1a0ced007 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0dd685c0331f34656918d8a98dca54e4 = $(`<div id="html_0dd685c0331f34656918d8a98dca54e4" style="width: 100.0%; height: 100.0%;">     <b>Almondwood Apartments</b><br>     ⭐ Rating: 3.9 from (23) ratings<br>     📍 1212 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 44 mins     </div>`)[0];
+                popup_0a01596fc50c87d4cc8833d1a0ced007.setContent(html_0dd685c0331f34656918d8a98dca54e4);
+            
+        
+
+        circle_marker_b3aa9243053d6c337f55f8c5fb72a4b8.bindPopup(popup_0a01596fc50c87d4cc8833d1a0ced007)
+        ;
+
+        
+    
+    
+            var circle_marker_f3c75c7afbb238d4c005d2876a86c25f = L.circleMarker(
+                [38.546601, -121.7346059],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_769df865618c08827013f1ebc148b600 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_19d7611a81a2bd4c7f067c76f3ce3505 = $(`<div id="html_19d7611a81a2bd4c7f067c76f3ce3505" style="width: 100.0%; height: 100.0%;">     <b>University House</b><br>     ⭐ Rating: 3.3 from (8) ratings<br>     📍 320 K St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 33 mins     </div>`)[0];
+                popup_769df865618c08827013f1ebc148b600.setContent(html_19d7611a81a2bd4c7f067c76f3ce3505);
+            
+        
+
+        circle_marker_f3c75c7afbb238d4c005d2876a86c25f.bindPopup(popup_769df865618c08827013f1ebc148b600)
+        ;
+
+        
+    
+    
+            var circle_marker_0d4d136854cd6853174f5cc395a8dfc9 = L.circleMarker(
+                [38.5495681, -121.7260513],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_71df020877d4dfe9e143e530d974faf6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bc7c30b953332e5d9eac015d4bb863c9 = $(`<div id="html_bc7c30b953332e5d9eac015d4bb863c9" style="width: 100.0%; height: 100.0%;">     <b>Cottages on 5th</b><br>     ⭐ Rating: 4.0 from (22) ratings<br>     📍 500 Pole Line Rd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 47 mins     </div>`)[0];
+                popup_71df020877d4dfe9e143e530d974faf6.setContent(html_bc7c30b953332e5d9eac015d4bb863c9);
+            
+        
+
+        circle_marker_0d4d136854cd6853174f5cc395a8dfc9.bindPopup(popup_71df020877d4dfe9e143e530d974faf6)
+        ;
+
+        
+    
+    
+            var circle_marker_f7a513d76f99e2bf69ac953531748dca = L.circleMarker(
+                [38.5614457, -121.760459],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_95b401b47bd80abe07f7f52f56303b66 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5284e9bb7a38d22532351b2b2c9f24a6 = $(`<div id="html_5284e9bb7a38d22532351b2b2c9f24a6" style="width: 100.0%; height: 100.0%;">     <b>La Salle Apartments</b><br>     ⭐ Rating: 3.3 from (31) ratings<br>     📍 880 Alvarado Ave, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 42 mins     </div>`)[0];
+                popup_95b401b47bd80abe07f7f52f56303b66.setContent(html_5284e9bb7a38d22532351b2b2c9f24a6);
+            
+        
+
+        circle_marker_f7a513d76f99e2bf69ac953531748dca.bindPopup(popup_95b401b47bd80abe07f7f52f56303b66)
+        ;
+
+        
+    
+    
+            var circle_marker_64c59d88afc224f292f7154100a6d593 = L.circleMarker(
+                [38.5487826, -121.7859662],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_c4f7b1968a3c7b4e641e1a30451dc6bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3d7f82663a622d70e6e176e6bbc12f78 = $(`<div id="html_3d7f82663a622d70e6e176e6bbc12f78" style="width: 100.0%; height: 100.0%;">     <b>Arlington Farm</b><br>     ⭐ Rating: 4.0 from (21) ratings<br>     📍 2901 Portage Bay W, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 56 mins     </div>`)[0];
+                popup_c4f7b1968a3c7b4e641e1a30451dc6bf.setContent(html_3d7f82663a622d70e6e176e6bbc12f78);
+            
+        
+
+        circle_marker_64c59d88afc224f292f7154100a6d593.bindPopup(popup_c4f7b1968a3c7b4e641e1a30451dc6bf)
+        ;
+
+        
+    
+    
+            var circle_marker_aa997c3d44d61c1037758551d137c0bc = L.circleMarker(
+                [38.5401484, -121.7240277],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_4073e4c6168ea01d9f194412f0f11948 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6e31b1dc6ae28870ca70894cee22c609 = $(`<div id="html_6e31b1dc6ae28870ca70894cee22c609" style="width: 100.0%; height: 100.0%;">     <b>Oakshade Commons-FPI Management</b><br>     ⭐ Rating: 3.2 from (46) ratings<br>     📍 2120 Cowell Blvd, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 42 mins     </div>`)[0];
+                popup_4073e4c6168ea01d9f194412f0f11948.setContent(html_6e31b1dc6ae28870ca70894cee22c609);
+            
+        
+
+        circle_marker_aa997c3d44d61c1037758551d137c0bc.bindPopup(popup_4073e4c6168ea01d9f194412f0f11948)
+        ;
+
+        
+    
+    
+            var circle_marker_35c9cfc9381185526480b8d7b66dcdda = L.circleMarker(
+                [38.553548, -121.7884335],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ddc975fa051f2132703464b5a16b0a50);
+        
+    
+        var popup_f31a8f8cc86069f83fbc65f51edfa099 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dc8c6e8ddbef3c2e8ecfb745e32fece0 = $(`<div id="html_dc8c6e8ddbef3c2e8ecfb745e32fece0" style="width: 100.0%; height: 100.0%;">     <b>Lakeshore</b><br>     ⭐ Rating: 3.4 from (30) ratings<br>     📍 1175 Lake Blvd, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 57 mins     </div>`)[0];
+                popup_f31a8f8cc86069f83fbc65f51edfa099.setContent(html_dc8c6e8ddbef3c2e8ecfb745e32fece0);
+            
+        
+
+        circle_marker_35c9cfc9381185526480b8d7b66dcdda.bindPopup(popup_f31a8f8cc86069f83fbc65f51edfa099)
+        ;
+
+        
+    
+    
+            feature_group_ddc975fa051f2132703464b5a16b0a50.addTo(map_adc75d2f2dc9d90ef85b5ba51b02360d);
+        
+    
+            var feature_group_ee05bf1f81cb02903891d2d909b81440 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_dd08940ab788398d45df9f2ccf125847 = L.circleMarker(
+                [38.5448052, -121.765171],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_452f9710dd8d41885a363eea9c178b28 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5a7d64481401611f57fc858c7b70a965 = $(`<div id="html_5a7d64481401611f57fc858c7b70a965" style="width: 100.0%; height: 100.0%;">     <b>Orchard Park Apartments</b><br>     ⭐ Rating: 2.4 from (36) ratings<br>     📍 Orchard Park Cir, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 20 mins     </div>`)[0];
+                popup_452f9710dd8d41885a363eea9c178b28.setContent(html_5a7d64481401611f57fc858c7b70a965);
+            
+        
+
+        circle_marker_dd08940ab788398d45df9f2ccf125847.bindPopup(popup_452f9710dd8d41885a363eea9c178b28)
+        ;
+
+        
+    
+    
+            var circle_marker_5ba7309fdb0c645b055d6b6b5dfe4c2e = L.circleMarker(
+                [38.5376785, -121.7262296],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_59ca2c1bbb1fb9479f5048f8f6bb65d8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1b9db32c8f765ee256386c6d3938ed3f = $(`<div id="html_1b9db32c8f765ee256386c6d3938ed3f" style="width: 100.0%; height: 100.0%;">     <b>Sharps & Flats Apartment Homes</b><br>     ⭐ Rating: 2.8 from (81) ratings<br>     📍 1660 Drew Cir, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 42 mins     </div>`)[0];
+                popup_59ca2c1bbb1fb9479f5048f8f6bb65d8.setContent(html_1b9db32c8f765ee256386c6d3938ed3f);
+            
+        
+
+        circle_marker_5ba7309fdb0c645b055d6b6b5dfe4c2e.bindPopup(popup_59ca2c1bbb1fb9479f5048f8f6bb65d8)
+        ;
+
+        
+    
+    
+            var circle_marker_20e2cf8927c15b462f2045e939464608 = L.circleMarker(
+                [38.5395013, -121.7230862],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_9fed7960ee7426c8889ac3fe93feaebf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_65befb199809574d6398967de067c12a = $(`<div id="html_65befb199809574d6398967de067c12a" style="width: 100.0%; height: 100.0%;">     <b>Sorrento Apartments</b><br>     ⭐ Rating: 2.4 from (33) ratings<br>     📍 1540 Valdora St, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 44 mins     </div>`)[0];
+                popup_9fed7960ee7426c8889ac3fe93feaebf.setContent(html_65befb199809574d6398967de067c12a);
+            
+        
+
+        circle_marker_20e2cf8927c15b462f2045e939464608.bindPopup(popup_9fed7960ee7426c8889ac3fe93feaebf)
+        ;
+
+        
+    
+    
+            var circle_marker_6ffeccd6242fc9018d5234e9f514d363 = L.circleMarker(
+                [38.5376185, -121.7277101],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_eeda28993db737da645646a014ed4e8a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7ae1b1bfd9f3ee61a0ca6726d0bc06a7 = $(`<div id="html_7ae1b1bfd9f3ee61a0ca6726d0bc06a7" style="width: 100.0%; height: 100.0%;">     <b>Octave</b><br>     ⭐ Rating: 2.8 from (69) ratings<br>     📍 1659 Drew Cir, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 44 mins     </div>`)[0];
+                popup_eeda28993db737da645646a014ed4e8a.setContent(html_7ae1b1bfd9f3ee61a0ca6726d0bc06a7);
+            
+        
+
+        circle_marker_6ffeccd6242fc9018d5234e9f514d363.bindPopup(popup_eeda28993db737da645646a014ed4e8a)
+        ;
+
+        
+    
+    
+            var circle_marker_4f106c2f36a48fdcd80d138ba39545e5 = L.circleMarker(
+                [38.5418147, -121.7767979],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_1505352957c41fc6f43063e920d58407 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ef04c50c785c42396f92f5d2c4173624 = $(`<div id="html_ef04c50c785c42396f92f5d2c4173624" style="width: 100.0%; height: 100.0%;">     <b>The Green at West Village</b><br>     ⭐ Rating: 2.6 from (77) ratings<br>     📍 2228 Tilia St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 34 mins     </div>`)[0];
+                popup_1505352957c41fc6f43063e920d58407.setContent(html_ef04c50c785c42396f92f5d2c4173624);
+            
+        
+
+        circle_marker_4f106c2f36a48fdcd80d138ba39545e5.bindPopup(popup_1505352957c41fc6f43063e920d58407)
+        ;
+
+        
+    
+    
+            var circle_marker_4ecd3ddcf59cf697c1679992acd10c56 = L.circleMarker(
+                [38.5568567, -121.7414871],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_aaa5463d104330eeec6cb273c35e2569 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_68e4e4c13d81aed0b212f9543248d3fb = $(`<div id="html_68e4e4c13d81aed0b212f9543248d3fb" style="width: 100.0%; height: 100.0%;">     <b>J Street Apartments</b><br>     ⭐ Rating: 2.9 from (60) ratings<br>     📍 1111 J St, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 43 mins     </div>`)[0];
+                popup_aaa5463d104330eeec6cb273c35e2569.setContent(html_68e4e4c13d81aed0b212f9543248d3fb);
+            
+        
+
+        circle_marker_4ecd3ddcf59cf697c1679992acd10c56.bindPopup(popup_aaa5463d104330eeec6cb273c35e2569)
+        ;
+
+        
+    
+    
+            var circle_marker_a4b1ec5b0a095a57a8fa9631240a313b = L.circleMarker(
+                [38.5425458, -121.7147354],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_99e513a7e472e2cb66173e935fd46a8d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_264a4427ec77b067ce47f1617a09c53c = $(`<div id="html_264a4427ec77b067ce47f1617a09c53c" style="width: 100.0%; height: 100.0%;">     <b>Renaissance Park Apartments</b><br>     ⭐ Rating: 2.7 from (77) ratings<br>     📍 3000 Lillard Dr, Davis, CA 95618, USA<br>     🚶🏻 Walk time: 55 mins     </div>`)[0];
+                popup_99e513a7e472e2cb66173e935fd46a8d.setContent(html_264a4427ec77b067ce47f1617a09c53c);
+            
+        
+
+        circle_marker_a4b1ec5b0a095a57a8fa9631240a313b.bindPopup(popup_99e513a7e472e2cb66173e935fd46a8d)
+        ;
+
+        
+    
+    
+            var circle_marker_6d5c993897ba6f9c83f340e2d305398b = L.circleMarker(
+                [38.5591405, -121.7407546],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_b6bd5a17aa32086e0eea5d9c4773ffaa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_23413254b927ce07a6dcd4f358257158 = $(`<div id="html_23413254b927ce07a6dcd4f358257158" style="width: 100.0%; height: 100.0%;">     <b>Pinecrest Apartments</b><br>     ⭐ Rating: 2.9 from (37) ratings<br>     📍 920 Cranbrook Ct, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 49 mins     </div>`)[0];
+                popup_b6bd5a17aa32086e0eea5d9c4773ffaa.setContent(html_23413254b927ce07a6dcd4f358257158);
+            
+        
+
+        circle_marker_6d5c993897ba6f9c83f340e2d305398b.bindPopup(popup_b6bd5a17aa32086e0eea5d9c4773ffaa)
+        ;
+
+        
+    
+    
+            var circle_marker_d72d7a16cc4bc25b3971a5adbb416c0f = L.circleMarker(
+                [38.5469627, -121.7651901],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ee05bf1f81cb02903891d2d909b81440);
+        
+    
+        var popup_1cec3686ab9ed0790b96e1d9bcf42627 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b2729e031650f9fb12d67e9b63db9b0f = $(`<div id="html_b2729e031650f9fb12d67e9b63db9b0f" style="width: 100.0%; height: 100.0%;">     <b>La Casa de Flores Apartments</b><br>     ⭐ Rating: 2.8 from (21) ratings<br>     📍 517 Oxford Cir, Davis, CA 95616, USA<br>     🚶🏻 Walk time: 22 mins     </div>`)[0];
+                popup_1cec3686ab9ed0790b96e1d9bcf42627.setContent(html_b2729e031650f9fb12d67e9b63db9b0f);
+            
+        
+
+        circle_marker_d72d7a16cc4bc25b3971a5adbb416c0f.bindPopup(popup_1cec3686ab9ed0790b96e1d9bcf42627)
+        ;
+
+        
+    
+    
+            feature_group_ee05bf1f81cb02903891d2d909b81440.addTo(map_adc75d2f2dc9d90ef85b5ba51b02360d);
+        
+    
+            var layer_control_ecdff1af2a1e2c8d98dc797b6a382e93_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_00d2a993750cb96ce66f29f47b7d2360,
+                },
+                overlays :  {
+                    "Top tier (\u003e 4\u2b50)" : feature_group_14e10a53ca6939a1596ba672c827458c,
+                    "Medium (3\u20134\u2b50)" : feature_group_ddc975fa051f2132703464b5a16b0a50,
+                    "Low (\u2264 3\u2b50)" : feature_group_ee05bf1f81cb02903891d2d909b81440,
+                },
+            };
+            let layer_control_ecdff1af2a1e2c8d98dc797b6a382e93 = L.control.layers(
+                layer_control_ecdff1af2a1e2c8d98dc797b6a382e93_layers.base_layers,
+                layer_control_ecdff1af2a1e2c8d98dc797b6a382e93_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_adc75d2f2dc9d90ef85b5ba51b02360d);
+
+        
+</script>
+</html>
