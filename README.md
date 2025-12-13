@@ -40,10 +40,12 @@ Files:
 
 - ucd_apartments_with_everything_south_cluster_rating<3.csv - a sliced version of data frame from "ucd_apartments_with_everything.csv". Only has 3 rows of apartment information that are clustered in the Southern Davis area and are all rated below 3-stars.
 - map.html - an interactive map feature where one can select the ratings as subgroups to view the distribution of apartment housing in tiers list, and click on pop-ups to view a detailed description of a specific apartment complex
+- STA141B_Final_Project.pdf - the complete final project report, with abstract, introduction, methods, results, summary, references, lists of tables and plots, and code appendix.
 
 Data Sources Used:
 
 - Google Maps Places API
+  - To successfully run the code, you need your own Google Maps API, which can be requested from https://console.cloud.google.com/apis/credentials. 
 - UC Davis Unitrans routes
 - Yelp (initial tests)
 - CollegePads (initial tests)
