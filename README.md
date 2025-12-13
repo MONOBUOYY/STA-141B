@@ -48,6 +48,7 @@ Data Sources Used:
 - Yelp (initial tests)
 - CollegePads (initial tests)
 
+
 Conclusion and Results:
 
 Overall, this project proves that proximity to UC Davis does not play a significant role in apartment ratings. We showed that more qualitative factors, like a reliable maintenance staff, responsiveness, and overall condition, are what matter most in determining overall satisfaction. In other words, our project proposed a better understanding of the apartment sourcing for students in the intense housing market of Davis.
